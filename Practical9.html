@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <style>
+        body { font-family: Arial; background: #f4f6fa; margin: 0; }
+        nav { background: navy; padding: 15px; }
+        nav a { color: white; margin: 15px; }
+        section { background: white; margin: 20px; padding: 20px; }
+        button { padding: 8px; background: green; color: white; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome, Student</h2>
+    <p>View your courses and results here.</p>
+    <button onclick="alert('Results displayed!')">View Results</button>
+</section>
+
+<section id="courses">
+    <h2>My Courses</h2>
+    <ul>
+        <li>Introduction to Web Technologies</li>
+        <li>Structured Programming Concepts</li>
+    </ul>
+</section>
+
+<section id="feedback">
+    <h2>Feedback Form</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('msg').innerHTML='Feedback submitted successfully!';">
+        <label>Name:</label>
+        <input type="text" required><br><br>
+              <label>Feedback:</label>
+        <textarea required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <p id="msg"></p>
+</section>
+
+</body>
+</html>
+
+
+
