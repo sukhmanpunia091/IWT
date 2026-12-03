@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    body { font-family: Arial; color: #333; font-size: 17px; }      /* inheritance: children inherit font & colour */
+    h1 { text-align: center; color: navy; }                          /* element selector */
+    .card { border: 2px solid navy; width: 420px; margin: auto; padding: 15px; }  /* class selector */
+    #name { color: crimson; font-size: 26px; }                       /* ID selector */
+    input[type="text"] { border: 2px solid green; padding: 4px; }    /* attribute selector */
+    a[href^="https"] { color: green; }                               /* attribute starts-with */
+    .card p span { background: yellow; }                             /* descendant (combined) selector */
+    ul > li { list-style: square; }                                  /* child combinator */
+    h2 + p { font-style: italic; }                                   /* adjacent sibling */
+    p { color: gray; }                                               /* specificity demo: element = lowest */
+    .card p { color: blue; }                                         /* class + element wins over p */
+    #special { color: red; }                                         /* ID wins over class + element */
+  </style>
+</head>
+<body>
+<h1>Student Profile</h1>
+  <div class="card">
+    <h2 id="name">Riya Sharma</h2>
+    <p>Roll No: <span>2610990001</span></p>
+    <p id="special">This text is red: ID selector has the highest specificity.</p>
+    <p>This text is blue: .card p beats p.</p>
+    <ul><li>HTML</li><li>CSS</li></ul>
+    <p>Name: <input type="text" value="Riya"></p>
+    <p><a href="https://www.chitkara.edu.in">Secure link</a> | <a href="page.html">Local link</a></p>
+  </div>
+</body>
+</html>
