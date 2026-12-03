@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive college event page with optimized images and video">
+  <title>Tech Fest 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f5f6fa; text-align: center; }
+    header { background: darkred; color: white; padding: 20px; }
+
+    .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+    .card { width: 300px; background: white; padding: 10px; border-radius: 8px;
+            -webkit-box-shadow: 0 0 6px gray; box-shadow: 0 0 6px gray; }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card h3 { margin-top: 8px; }
+
+    video { width: 90%; max-width: 600px; margin: 10px auto 30px; display: block; }
+
+    @media (max-width: 600px) {
+      .container { flex-direction: column; align-items: center; }
+      .card { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tech Fest 2026</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://picsum.photos/seed/tech/600/400" width="600" height="400" loading="lazy" alt="Hackathon">
+      <h3>Hackathon</h3>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/seed/cultural/600/400" width="600" height="400" loading="lazy" alt="Cultural Night">
+      <h3>Cultural Night</h3>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/seed/sports/600/400" width="600" height="400" loading="lazy" alt="Sports Day">
+      <h3>Sports Day</h3>
+    </div>
+  </div>
+
+  <h2>Event Highlights</h2>
+  <video controls preload="none" poster="https://picsum.photos/seed/poster/640/360">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+</body>
+</html>
