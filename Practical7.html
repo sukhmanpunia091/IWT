@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <h2>Student Registration (Validation)</h2>
+        <form action="#" method="post">
+            <label for="name">Name (letters only, 3-30</label>
+            <input type="text" id="name" name="student_name" required minlength="3" maxlength="30"><br><br>
+            <label for="phone">Mobile (10 digits)</label>
+            <input type="tel" required maxlength="10" id="phone" name="phone_number" pattern="[6-9] [0-9]{9}"><br><br>
+
+            <label for="email">Student Email</label>
+            <input type="email" id="email" name="student_email" required><br><br>
+
+            <label for="pass">Password (max 10 dgigts)</label>
+            <input type="password" id="pass" name="password" maxlength="8" required><br><br>
+
+            <label for="age">Age (17-30)</label>
+            <input type="number" required max="30" min="17" id="age" name="student_age"><br><br>
+
+            <label for="dob">Date of Birth</label>
+                      <input type="date" required name="dob" id="dob"><br><br><br>
+
+            <input type="checkbox" required>I agree to the terms.<br><br>
+
+            <button type="submit">Submit</button><br><br>
+            <button type="reset">Reset</button><br><br
+
+        </form>
+    </body>
+</html>
+
