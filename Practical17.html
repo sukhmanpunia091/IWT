@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms, Transitions and Animations</title>
+  <style>
+    body{font-family:Arial;background:#101b2d;color:#fff;text-align:center;margin:0;padding:20px}
+    .row{display:flex;gap:30px;justify-content:center;align-items:center;margin:30px 0;flex-wrap:wrap}
+    .card{width:170px;height:110px;background:#fff;color:#222;border-radius:10px;padding:10px;
+          transition:transform .4s, box-shadow .4s}
+    .card:hover{transform:translateY(-12px) scale(1.1) rotate(-3deg);box-shadow:0 12px 20px #0008}
+    img{width:200px;border-radius:8px;transition:transform .5s,filter .5s}
+    img:hover{transform:scale(1.2) rotate(5deg);filter:brightness(1.2)}
+    .btn{background:#1f7a4d;color:#fff;border:0;padding:12px 26px;border-radius:30px;
+         transition:background .3s,transform .3s}
+    .btn:hover{background:#e08a00;transform:skewX(-10deg) scale(1.1)}
+    .ball{width:60px;height:60px;background:#ff5a3c;border-radius:50%;animation:bounce 1.2s ease-in-out infinite}
+    .spin{width:70px;height:70px;background:#4cc3ff;animation:spin 3s linear infinite}
+    .pulse{width:80px;height:80px;background:#ffd23c;border-radius:12px;animation:pulse 1.5s infinite alternate}
+    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-50px)}}
+    @keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+    @keyframes pulse{from{transform:scale(.8);opacity:.5}to{transform:scale(1.2);opacity:1}}
+  </style>
+</head>
+<body>
+  <h1>CSS Effects</h1>
+  <div class="row">
+    <div class="card"><h3>Card</h3>Hover me</div>
+    <img src="img/event.png" alt="event">
+    <button class="btn">Hover Button</button>
+  </div>
+  <div class="row"><div class="ball"></div><div class="spin"></div><div class="pulse"></div></div>
+</body>
+</html>
+
