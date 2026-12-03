@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu - Flexbox</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family:Arial;margin:0;background:#fff8ee}
+    header{background:#b3441c;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 25px}
+    header ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    .menu{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:20px;padding:25px}
+    .item{flex:1 1 220px;max-width:280px;background:#fff;border-radius:8px;box-shadow:0 2px 6px #0003;
+          display:flex;flex-direction:column;overflow:hidden}
+    .pic{height:110px;display:flex;align-items:center;justify-content:center;font-size:50px;background:#ffe2b8}
+    .info{padding:12px;display:flex;flex-direction:column;flex:1}
+    .info p{flex:1}
+    .row{display:flex;justify-content:space-between;align-items:center}
+    .price{font-weight:bold;color:#b3441c}
+    button{background:#b3441c;color:#fff;border:0;padding:6px 12px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <header><h2>Tasty Bites</h2><ul><li>Starters</li><li>Mains</li><li>Desserts</li></ul></header>
+  <div class="menu">
+    <div class="item"><div class="pic">&#127829;</div><div class="info"><h3>Margherita Pizza</h3><p>Classic cheese pizza with fresh basil.</p><div class="row"><span class="price">Rs. 249</span><button>Order</button></div></div></div>
+    <div class="item"><div class="pic">&#127828;</div><div class="info"><h3>Veg Burger</h3><p>Crispy patty with lettuce, tomato and special sauce, served with fries.</p><div class="row"><span class="price">Rs. 129</span><button>Order</button></div></div></div>
+    <div class="item"><div class="pic">&#127837;</div><div class="info"><h3>Noodles</h3><p>Hakka noodles tossed with vegetables.</p><div class="row"><span class="price">Rs. 149</span><button>Order</button></div></div></div>
+    <div class="item"><div class="pic">&#127846;</div><div class="info"><h3>Ice Cream</h3><p>Vanilla scoop with chocolate syrup.</p><div class="row"><span class="price">Rs. 79</span><button>Order</button></div></div></div>
+  </div>
+</body>
+</html>
