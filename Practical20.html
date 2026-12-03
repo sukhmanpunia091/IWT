@@ -1,0 +1,58 @@
+<!-- ===== BEFORE : page with errors ===== -->
+<html>
+<head>
+  <title>Chitkara College
+  <style>
+    .navbar  { display:flex; justify-content:center; gap:15px; }
+    .banner  { text-align:centre; background-colour:#1e3a8a; color:white; padding:20px; }  /* centre, background-colour = wrong */
+    .card    { width:250px; margin:0 auto; border:1px solid grey; padding:10; }             /* padding needs a unit */
+    .logo    { float:rigth; width:80px; }                                                   /* rigth = wrong value */
+  </style>
+</head>
+<body>
+  <img src="chitkaralogo.jpg" class="logo">                      <!-- alt missing -->
+  <div class="navbar">
+    <a href="hom.html">Home</a>                          <!-- broken link (typo) -->
+    <a href="courses.html>Courses</a>                    <!-- closing quote missing -->
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="banner"><h1>Welcome to Chitkara College</h2></div>   <!-- h1 closed with h2 -->
+  <div class="card">
+    <p>Admissions open for <b>B.E. <i>CSE</b></i>.</p>            <!-- wrong nesting -->
+    <ul><li>Placements</li><li>Hostel</ul>                        <!-- li not closed -->
+</body>                                                           <!-- div.card not closed -->
+</html>
+
+<!-- ===== AFTER : corrected page ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara College</title>
+  <style>
+    body    { font-family: Arial, sans-serif; margin: 0; }
+    .navbar { display: flex; justify-content: center; gap: 15px; padding: 10px; background: #eef2ff; }
+    .banner { text-align: center; background-color: #1e3a8a; color: white; padding: 20px; }
+    .card   { width: 250px; margin: 20px auto; border: 1px solid grey; padding: 10px; }
+    .logo   { float: right; width: 80px; }
+  </style>
+</head>
+<body>
+  <img src="chitkaralogo.jpg" class="logo" alt="Chitkara College logo">
+  <div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="banner" id="home"><h1>Welcome to Chitkara College</h1></div>
+  <div class="card" id="courses">
+    <p>Admissions open for <b>B.E. <i>CSE</i></b>.</p>
+    <ul>
+      <li>Placements</li>
+      <li>Hostel</li>
+    </ul>
+  </div>
+  <p id="contact" style="text-align:center">Contact: info@college.edu</p>
+</body>
+</html>
