@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Types Demo</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style11.css">
+  <!-- Internal CSS -->
+  <style>
+    h2 { color: rgb(200, 60, 20); font-size: 1.6em; border-bottom: 2px solid #c83c14; }
+    .box { width: 60%; background: hsl(210, 60%, 92%); padding: 15px; margin: 15px auto; border-radius: 6px; }
+    .big { font-size: 24px; font-weight: bold; font-family: Arial, sans-serif; }
+    .center { text-align: center; text-decoration: underline; text-shadow: 1px 1px 2px gray; }
+  </style>
+</head>
+<body>
+  <h1>CSS Styling Demo</h1>
+  <h2>Internal CSS heading</h2>
+  <div class="box">
+    <p class="big">Font size in px, bold, Arial.</p>
+    <p class="center">Centered, underlined, with text shadow.</p>
+    <p>Normal paragraph styled by external CSS with <span class="highlight">highlighted text</span>.</p>
+    <p id="note">ID selector: italic dark red text.</p>
+    <p style="color:#fff;background-color:#1f7a4d;padding:8px;font-size:1.1rem;">Inline CSS applied using the style attribute.</p>
+    <p style="width:50vw;border:1px dashed #333">Width set in vw units (50vw).</p>
+  </div>
+</body>
+</html>
