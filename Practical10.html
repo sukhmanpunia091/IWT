@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+    <style>
+        body { font-family: Arial; margin: 20px; line-height: 1.6; }
+        header { background: navy; color: white; padding: 15px; }
+        a, button, input, select, textarea { margin: 8px; }
+        a:focus, input:focus, button:focus {
+            outline: 3px solid orange;
+        }
+        label { display: block; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+<a href="#main">Skip to Main Content</a>
+
+<header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main Navigation">
+              <a href="#main">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main id="main">
+    <section id="courses">
+        <h2>Campus</h2>
+        <img src="chitkara.webp" alt="Students attending a campus event" width="300">
+    </section>
+
+    <section id="contact">
+        <h2>Contact Form</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input id="name" type="text" required>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email">
+
+            <label for="topic">Topic:</label>
+            <select id="topic">
+                <option>Admissions</option>
+                <option>Exams</option>
+              </select>
+
+            <label for="msg">Message:</label>
+            <textarea id="msg" rows="3"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Chitkara University</p>
+</footer>
+
+</body>
+</html>
+
