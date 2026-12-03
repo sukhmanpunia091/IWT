@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Cards</title>
+    <style>
+    body{font-family:Arial;background:#eef1f6;margin:0;padding:20px}
+    .cards{display:flex;gap:25px;justify-content:center}
+    .card{
+      box-sizing:border-box;      /* width includes padding and border */
+      width:260px; height:280px;
+      margin:10px; padding:20px;
+      border:3px solid #1f3a5f; border-radius:10px;
+      background:linear-gradient(#ffffff,#dfe9f7);
+    }
+    .card h3{margin-top:0;color:#1f3a5f}
+          .card.content-box{box-sizing:content-box;background:#fff3d6;border-color:#c77d00}
+    .price{font-weight:bold;color:#1f7a4d;font-size:22px}
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center">Our Services</h1>
+  <div class="cards">
+    <div class="card"><h3>Web Design</h3><p>Responsive websites for colleges and startups.</p><p class="price">Rs. 5000</p></div>
+    <div class="card"><h3>App Development</h3><p>Android and cross-platform applications.</p><p class="price">Rs. 9000</p></div>
+    <div class="card content-box"><h3>content-box card</h3><p>Same width: 260px, but it renders wider as padding and border are added.</p></div>
+  </div>
+</body>
+</html>
