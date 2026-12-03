@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Client Page</title></head>
+<body>
+  <h1>Client-Server Demo</h1>
+  <p id="out">Click the button to send an HTTP request to the server.</p>
+  <button onclick="getData()">Send Request</button>
+  <script>
+    function getData() {
+      fetch("http://localhost:8000/hello")          // HTTP GET request
+        .then(r => r.text())                        // HTTP response body
+        .then(t => document.getElementById("out").innerText = t);
+    }
+  </script>
+</body>
+</html>
