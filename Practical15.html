@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News - Responsive</title>
+  <style>
+    body{font-family:Arial;margin:0;font-size:1rem}
+    header{background:#222;color:#fff;text-align:center;padding:3vh 2vw}
+    header h1{font-size:5vw;margin:0}
+    .layout{display:flex;flex-wrap:wrap;gap:2%;padding:2%}
+    .main{width:64%}
+    .side{width:32%;background:#f0f0f0;padding:1em}
+    .news{background:#fff;border-bottom:1px solid #ccc;padding:1em 0}
+    footer{background:#222;color:#fff;text-align:center;padding:1em}
+    /* Tablet */
+    @media (max-width:900px){
+      header h1{font-size:7vw}
+      .main{width:100%}
+      .side{width:100%;margin-top:1em}
+    }
+    /* Mobile */
+    @media (max-width:500px){
+      body{font-size:.9rem;background:#fffbe6}
+      header h1{font-size:9vw}
+    }
+  </style>
+</head>
+<body>
+  <header><h1>The Daily Chronicle</h1></header>
+  <div class="layout">
+    <div class="main">
+      <div class="news"><h2>Campus placement drive begins</h2><p>Over 50 companies will visit the campus this month for recruitment.</p></div>
+      <div class="news"><h2>Annual tech fest announced</h2><p>Students can register for coding, robotics and design events.</p></div>
+      <div class="news"><h2>New library opens</h2><p>The digital library offers 24x7 access to journals and e-books.</p></div>
+    </div>
+    <aside class="side"><h3>Trending</h3><p>1. Exam Schedule<br>2. Hackathon<br>3. Scholarships</p></aside>
+  </div>
+  <footer>&copy; 2026 Daily Chronicle</footer>
+</body>
+</html>
