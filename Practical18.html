@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Grid Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4">
+    <div class="p-4 mb-4 bg-primary text-white text-center rounded">
+      <h1>My Website Layout</h1><p class="mb-0">Built with Bootstrap Grid</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-3"><div class="p-3 bg-light border rounded h-100"><h5>Sidebar</h5><p>col-md-3</p></div></div>
+      <div class="col-12 col-md-6"><div class="p-3 bg-white border rounded h-100"><h5>Main Content</h5><p class="text-muted">col-md-6. Resize the window to see columns stack on small screens.</p></div></div>
+      <div class="col-12 col-md-3"><div class="p-3 bg-light border rounded h-100"><h5>Ads</h5><p>col-md-3</p></div></div>
+    </div>
+    <div class="row g-3 mt-2">
+      <div class="col-6 col-lg-3"><div class="p-3 bg-success text-white text-center rounded">Box 1</div></div>
+      <div class="col-6 col-lg-3"><div class="p-3 bg-warning text-dark text-center rounded">Box 2</div></div>
+      <div class="col-6 col-lg-3"><div class="p-3 bg-danger text-white text-center rounded">Box 3</div></div>
+      <div class="col-6 col-lg-3"><div class="p-3 bg-info text-dark text-center rounded">Box 4</div></div>
+    </div>
+    <footer class="d-flex justify-content-between mt-4 pt-3 border-top text-secondary">
+      <span>&copy; 2026</span><span class="fw-bold">Utility classes used: p-, m-, bg-, text-, d-flex</span>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
