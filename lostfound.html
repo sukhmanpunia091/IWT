@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lost & Found | Foundly</title>
+        <link rel="icon" href="lost-items-icon-lost-and-found-icon-free-vector.jpg">
+        <style>
+            
+            body{
+                    font-family: Arial, sans-serif;
+                    padding: 0;
+                    margin: 0;
+                    background-color: #f5f7fb;
+                    color: #333;
+                }
+            header
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 20px;
+                    text-align: center;
+                }
+            nav
+                {
+                    margin-top: 15px;
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+            nav a{
+                    color: white;
+                    text-decoration: none;
+                    font-size: 18px;
+                    font-weight: bold;
+                }
+            nav a:hover
+                {
+                    color: #3498db;
+                    text-decoration: underline;
+                }
+            section
+                {
+                    padding: 30px;
+                    margin: 20px;
+                    background-color: white;
+                    border-radius: 10px;
+                }
+            h1,h2,h3
+                {
+                    color: #1e3a5f;
+                }
+            h1
+                {
+                    color: white;
+                }
+            .item-card
+            {
+                width: 250px;
+                background-color: white;
+                padding: 20px;
+                border-radius: 8px;
+                text-align: center;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                box-sizing: border-box;
+            }
+            .item-container
+            {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                flex-wrap: wrap;
+                margin-top: 20px;
+            }
+            .item-card img{
+                width: 100%;
+                object-fit: cover;
+                height: 160px;
+                margin-bottom: 10px;
+                box-sizing: border-box;
+            }
+            .item-card h3
+            {
+                color: #1e3a5f;
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+            .item-card p
+            {
+                color: #333;
+                font-size: 14px;
+                line-height: 1.6;
+                margin: 5px 0;
+            }
+            .item-card:hover
+            {
+                transform: translateY(-5px);
+                box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+            }
+            footer
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 25px;
+                    text-align: center;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: flex-start;
+                    justify-content: space-around;
+                    
+                }
+                footer div
+                {
+                    flex: 1;
+                    min-width: 200px;
+                }
+                footer h2
+                {
+                    color: white;
+                    margin-bottom: 15px;
+                }
+                footer ul
+                {
+                    list-style: none;
+                    padding: 0;
+                }
+                footer li
+                {
+                    margin: 10px 0;
+                }
+                footer a
+                {
+                    color: white;
+                    text-decoration: none;
+                }
+                footer a:hover 
+                {
+                    text-decoration: underline;
+                }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Foundly</h1>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="lostfound.html">Lost & Found</a>
+                <a href="report.html">Report an Item</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>Lost & Found Items</h2>
+                <p>Explore items reported missing or found on the Chitkara University campus. Browse the details below and reconnect with your belongings.</p>
+            </section>
+            <section>
+                <h2>Lost Items</h2>
+                <p>Browse items that students have reported missing.</p>
+                <div class="item-container">
+                <div class="item-card">
+                    <img src="Water bottle.jpg" alt="Blue water bottle">
+                    <h3>Water Bottle</h3>
+                    <p>Category: Other</p>
+                    <p>Location: Square 1</p>
+                    <p>Date Reported: 15 November 2026</p>
+                    <p>A blue Milton water bottle was reported missing near the Square 1 Burger King.</p>
+                </div>
+                <div class="item-card">
+                    <img src="spiral notebook.jpg" alt="Black Spiral Journal">
+                    <h3>Black Journal</h3>
+                    <p>Category: Stationery</p>
+                    <p>Location: Library</p>
+                    <p>Date Reported: 16 November 2026</p>
+                    <p>A black spiral journal with sketches inside was reported in the Library.</p>
+                </div>
+                <div class="item-card">
+                    <img src="earphones.webp" alt="Black earphones">
+                    <h3>Black wireless earphones</h3>
+                    <p>Category: Electronics</p>
+                    <p>Location: Turing Block</p>
+                    <p>Date Reported: 17 November 2026</p>
+                    <p>Black wireless earphones were reported missing in Room 510, 5th Floor, Turing Block.</p>
+                </div>
+                </div>
+            </section>
+            <section>
+                <h2>Found Items</h2>
+                <p>Explore items found by students around the campus.</p>
+                <div class="item-container">
+                    <div class="item-card">
+                        <img src="Water bottle.jpg" alt="Blue Water Bottle">
+                        <h3>Blue Water Bottle</h3>
+                        <p>Category: Other</p>
+                        <p>Location: Square 1</p>
+                        <p>Date Found: 18 November 2026</p>
+                        <p>A blue Milton water bottle was found near the Square 1 Blue Tokai.</p>
+                    </div>
+                    
+                <div class="item-card">
+                    <img src="spiral notebook.jpg" alt="Black Spiral Journal">
+                    <h3>Black Journal</h3>
+                    <p>Category: Stationery</p>
+                    <p>Location: From Librarian</p>
+                    <p>Date Reported: 19 November 2026</p>
+                    <p>A black spiral journal was found from the Librarian.</p>
+                </div>
+                <div class="item-card">
+                    <img src="earphones.webp" alt="Black earphones">
+                    <h3>Black wireless earphones</h3>
+                    <p>Category: Electronics</p>
+                    <p>Location: Turing Block</p>
+                    <p>Date Reported: 19 November 2026</p>
+                    <p>Black wireless earphones were found on the 5th Floor of Turing Block.</p>
+                </div>
+            </div>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <h2>About Foundly</h2>
+                <p>Foundly helps students report, discover and recover lost belongings within the campus.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lostfound.html">Lost & Found</a></li>
+                    <li><a href="report.html">Report an Item</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact Us</h2>
+                <h4>Chitkara University</h4>
+                <p>Chandigarh-Patiala Highway, NH 64, Tehsil Rajpura, Patiala District, Punjab, 140601, India</p>
+                <p><a href="mailto:sukhmandeep0874.becse26@chitkara.edu.in">Email</a></p>
+            </div>
+            <p>© 2026 Foundly. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>ffff
