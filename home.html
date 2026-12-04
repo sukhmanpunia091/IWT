@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Foundly | Campus Lost & Found</title>
+            <link rel="icon" href="lost-items-icon-lost-and-found-icon-free-vector.jpg">
+            <style>
+                body{
+                    font-family: Arial, sans-serif;
+                    padding: 0;
+                    margin: 0;
+                    background-color: #f5f7fb;
+                    color: #333;
+                }
+                header
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 20px;
+                    text-align: center;
+                }
+                nav
+                {
+                    margin-top: 15px;
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+                nav a{
+                    color: white;
+                    text-decoration: none;
+                    font-size: 18px;
+                    font-weight: bold;
+                }
+                nav a:hover{
+                    color: #3498db;
+                    text-decoration: underline;
+                }
+                main section:first-child img
+                {
+                    max-width: 100%;
+                    height: auto;
+                    margin-top: 20px;
+                }
+                section
+                {
+                    padding: 30px;
+                    margin: 20px;
+                    background-color: white;
+                    border-radius: 10px;
+                }
+                h1,h2,h3
+                {
+                    color: #1e3a5f;
+                }
+                .item-image {
+                    width: 120px !important;
+                    height: 120px !important;
+                    object-fit: cover;
+                    display: block;
+                    margin: 10px auto;
+                }
+                .item-card
+                {
+                    width: 220px;
+                    padding: 15px;
+                    background-color: white;
+                    border-radius: 8px;
+                    text-align: center;
+                    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                }
+                .item-container
+                {
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+                th,td
+                {
+                    border: 1px solid #ccc;
+                    padding: 12px;
+                    text-align: left;
+                }
+                th
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 12px;
+                }
+                tr:hover
+                {
+                    background-color: #eaf3fa;
+                }
+                td,th
+                {
+                    padding: 12px;
+                }
+                button
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 10px 20px;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+                button:hover
+                {
+                    background-color: #3498db;
+                }
+                footer
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 25px;
+                    text-align: center;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: flex-start;
+                    justify-content: space-around;
+                    
+                }
+                footer div
+                {
+                    flex: 1;
+                    min-width: 200px;
+                }
+                footer h2
+                {
+                    color: white;
+                    margin-bottom: 15px;
+                }
+                footer ul
+                {
+                    list-style: none;
+                    padding: 0;
+                }
+                footer li
+                {
+                    margin: 10px 0;
+                }
+                footer a
+                {
+                    color: white;
+                    text-decoration: none;
+                }
+                footer a:hover 
+                {
+                    text-decoration: underline;
+                }
+            </style>
+    </head>
+    <body>
+        <header>
+            <h1>Foundly</h1>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="lostfound.html">Lost & Found</a>
+                <a href="report.html">Report an Item</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h1>Welcome to Foundly</h1>
+                <h3>Lost Something? Let's Find It.</h3>
+                <p>Our website Foundly helps students reconnect with their lost belongings on campus.</p>
+                <a href="lostfound.html">
+                <button type="button">Explore Lost & Found</button>
+                </a>
+                <a href="report.html">
+                <button type="button">Report an Item</button>
+                </a>
+                <img src="l&fimage.jpg" alt="Lost & Found">
+            </section>
+            <section>
+                <h2>How Foundly Works</h2>
+                <p>Foundly helps students report, discover and reconnect with lost belongings across the campus.</p>
+                <div>
+                    <h3>Report an Item</h3>
+                    <p>Found something on campus or lost your belongings? Submit a report with the item's details,date, and location.</p>
+                </div>
+                <div>
+                    <h3>Browse Lost & Found</h3>
+                    <p>Explore the list of reported items, check their descriptions and see whether someone has found what you're looking for.
+                    </p>
+                </div>
+                <div>
+                    <h3>Reconnect with Your Belongings</h3>
+                    <p>Found your missing item? Follow the provided contact information and connect with the person who reported it.</p>
+                </div>
+            </section>
+            <section>
+                <h2>Recently Found Items</h2>
+                <p>Here are some of the recently reported items on the campus.</p>
+                <div class="item-container">
+                <div class="item-card">
+                    <h3>Water Bottle</h3>
+                    <p>Blue reusable bottle (Milton)</p>
+                    <p>Location: Square 1</p>
+                    <label>Found</label>
+                    <img class="item-image" src="Water bottle.jpg" alt="Water Bottle">
+                </div>
+                 <div class="item-card">
+                    <h3>journal</h3>
+                    <p>Black spiral journal with name Mehak</p>
+                    <p>Location: Library</p>
+                    <label>Found</label>
+                    <img class="item-image" src="spiral notebook.jpg" alt="Black Spiral journal">
+                </div>
+                <div class="item-card">
+                    <h3>Earphones</h3>
+                    <p>Black wireless earphones</p>
+                    <p>Location: 5th floor Turing 501</p>
+                    <label>Found</label>
+                    <img class="item-image" src="earphones.webp" alt="Earphones">
+                </div>
+                </div>
+                <h2>Item Report Summary</h2>
+                <table>
+                    <thead>
+                        <tr>
+                        <th>Item Name</th>
+                        <th>Category</th>
+                        <th>Location</th>
+                        <th>Date Reported</th>
+                        <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Water Bottle</td>
+                            <td>Bottle</td>
+                            <td>Square 1</td>
+                            <td>15 Nov</td>
+                            <td>Found</td>
+                        </tr>
+                        <tr>
+                            <td>Journal</td>
+                            <td>Stationery</td>
+                            <td>Library</td>
+                            <td>16 Nov</td>
+                            <td>Found</td>
+                        </tr>
+                        <tr>
+                            <td>Earphones</td>
+                            <td>Electronics</td>
+                            <td>Turing Block</td>
+                            <td>17 Nov</td>
+                            <td>Found</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <h2>About Foundly</h2>
+                <p>Foundly helps students report, discover and recover lost belongings within the campus.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lostfound.html">Lost & Found</a></li>
+                    <li><a href="report.html">Report an Item</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact Us</h2>
+                <h4>Chitkara University</h4>
+                <p>Chandigarh-Patiala Highway, NH 64, Tehsil Rajpura, Patiala District, Punjab, 140601, India</p>
+                <p><a href="mailto:sukhmandeep0874.becse26@chitkara.edu.in">Email</a></p>
+            </div>
+            <p>© 2026 Foundly. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>
