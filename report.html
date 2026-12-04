@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Report an Item | Foundly</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="lost-items-icon-lost-and-found-icon-free-vector.jpg">
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #f5f7fb;
+                color: #333;
+            }
+             header
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 20px;
+                    text-align: center;
+                }
+                nav
+                {
+                    margin-top: 15px;
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+                nav a:hover
+                {
+                    color: #3498db;
+                    text-decoration: underline;
+                }
+                nav a{
+                    color: white;
+                    text-decoration: none;
+                    font-weight: bold;
+                }
+                h2
+                {
+                    color: #1e3a5f;
+                    text-align: center;
+                    margin-bottom: 20px;
+                }
+                section p
+                {
+                    color: #666;
+                    text-align: center;
+                    margin-bottom: 25px;
+                }
+                section
+                {
+                    background-color: white;
+                    padding: 30px;
+                    margin: 30px auto;
+                    max-width: 700px;
+                    border-radius: 10px;
+                }
+                input,select,textarea
+                {
+                    width: 100%;
+                    padding: 10px;
+                    margin: 8px 0;
+                    border: 1px solid #ccc;
+                    border-radius: 5px;
+                    box-sizing: border-box;
+                }
+                button
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 12px 25px;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    font-size: 16px;
+                }
+                button:hover
+                {
+                    background-color: #3498db;
+                }
+                input[type="radio"]
+                {
+                    width: auto;
+                    margin: 10px 5px;
+                }
+                input[type="file"]
+                {
+                    width: auto;
+                    margin: 10px 0;
+                }
+                label
+                {
+                    font-weight: bold;
+                    display: block;
+                    margin-top: 10px;
+                }
+                label.radio-label
+                {
+                    display: inline-block;
+                    margin-right: 20px;
+                    font-weight: normal;
+                }
+                footer
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 25px;
+                    text-align: center;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: flex-start;
+                    justify-content: space-around;
+                    
+                }
+                footer div
+                {
+                    flex: 1;
+                    min-width: 200px;
+                }
+                footer h2
+                {
+                    color: white;
+                    margin-bottom: 15px;
+                }
+                footer ul
+                {
+                    list-style: none;
+                    padding: 0;
+                }
+                footer li
+                {
+                    margin: 10px 0;
+                }
+                footer a
+                {
+                    color: white;
+                    text-decoration: none;
+                }
+                footer a:hover 
+                {
+                    text-decoration: underline;
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Foundly</h1>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="lostfound.html">Lost & Found</a>
+                <a href="report.html">Report an Item</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>Report a Lost or Found Item</h2>
+                <p>Fill in the details below to report a lost or found item.</p>
+                <form>
+                    <label for="name">Student Name</label>
+                    <input type="text" name="student_name" required id="name"><br><br>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required name="email"><br><br>
+                    <label for="item">Item Name</label>
+                    <input type="text" name="item_name" id="item" required><br><br>
+                    <label for="category">Category</label>
+                    <select id="category" name="category" required>
+                    <option value="">Select a category</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="stationery">Stationery</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="books">Books</option>
+                    <option value="other">Other</option>
+                    </select><br><br>
+
+                    <label>Report Type</label>
+                    <br>
+
+                    <label class="radio-label" for="lost"><input type="radio" id="lost" name="report_type" value="lost" required>Lost</label>
+                    <label class="radio-label" for="found"><input type="radio" id="found" name="report_type" value="found">Found</label><br><br>
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="location"><br><br>
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required><br><br>
+                    <label for="description">Description</label>
+
+                    <textarea id="description" name="description" rows="4" placeholder="Enter item details"></textarea><br><br>
+
+                    <label for="img">Item Photograph</label>
+                    <input type="file" accept="image/*" id="img" name="item_image"><br><br>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <h2>About Foundly</h2>
+                <p>Foundly helps students report, discover and recover lost belongings within the campus.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lostfound.html">Lost & Found</a></li>
+                    <li><a href="report.html">Report an Item</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact Us</h2>
+                <h4>Chitkara University</h4>
+                <p>Chandigarh-Patiala Highway, NH 64, Tehsil Rajpura, Patiala District, Punjab, 140601, India</p>
+                <p><a href="mailto:sukhmandeep0874.becse26@chitkara.edu.in">Email</a></p>
+            </div>
+            <p>© 2026 Foundly. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>
