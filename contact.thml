@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Foundly | Campus Lost & Found</title>
+            <link rel="icon" href="lost-items-icon-lost-and-found-icon-free-vector.jpg">
+            <style>
+                body
+                {
+                    font-family: Arial, sans-serif;
+                    padding: 0;
+                    margin: 0;
+                    background-color: #f5f7fb;
+                    color: #333;
+                }
+                header
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 20px;
+                    text-align: center;
+                }
+                nav
+                {
+                    margin-top: 15px;
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+                nav a
+                {
+                    color: white;
+                    text-decoration: none;
+                    font-size: 18px;
+                    font-weight: bold;
+                }
+                nav a:hover
+                {
+                    color: #3498db;
+                    text-decoration: underline;
+                }
+                section
+                {
+                    padding: 30px;
+                    margin: 20px;
+                    background-color: white;
+                    border-radius: 10px;
+                }
+                h1,h2,h3
+                {
+                    color: #1e3a5f;
+                }
+                header h1
+                {
+                    color: white;
+                }
+                form
+                {
+                    margin-top: 20px;
+                }
+                input, textarea
+                {
+                    width: 100%;
+                    padding: 12px;
+                    margin: 10px 0;
+                    border: 1px solid #ccc;
+                    border-radius: 5px;
+                    box-sizing: border-box;
+                }
+                button
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 12px 20px;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+                button:hover
+                {
+                    background-color: #3498db;
+                }
+                footer
+                {
+                    background-color: #1e3a5f;
+                    color: white;
+                    padding: 25px;
+                    text-align: center;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: flex-start;
+                    justify-content: space-around;
+                    
+                }
+                footer div
+                {
+                    flex: 1;
+                    min-width: 200px;
+                }
+                footer h2
+                {
+                    color: white;
+                    margin-bottom: 15px;
+                }
+                footer ul
+                {
+                    list-style: none;
+                    padding: 0;
+                }
+                footer li
+                {
+                    margin: 10px 0;
+                }
+                footer a
+                {
+                    color: white;
+                    text-decoration: none;
+                }
+                footer a:hover 
+                {
+                    text-decoration: underline;
+                }
+            </style>
+            </head>
+            <body>
+                <header>
+            <h1>Foundly</h1>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="lostfound.html">Lost & Found</a>
+                <a href="report.html">Report an Item</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h1>Contact Us</h1>
+                <p>Have questions or need help with a lost or found item? Get in touch with us!</p>
+                <h2>Get in Touch</h2>
+                <p>Email: found@gmail.com</p>
+                <p>Location: Chitkara University Campus</p>
+                <h2>Send Us a Message</h2>
+                <form>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email Address: </label>
+                    <input type="email" id="email" name="email_address" required><br><br>
+                    <label for="subject">Subject: </label>
+                    <input type="text" id="subject" name="subject" required><br><br>
+                    <label for="message">Your Message :</label>
+                    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <h2>About Foundly</h2>
+                <p>Foundly helps students report, discover and recover lost belongings within the campus.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lostfound.html">Lost & Found</a></li>
+                    <li><a href="report.html">Report an Item</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact Us</h2>
+                <h4>Chitkara University</h4>
+                <p>Chandigarh-Patiala Highway, NH 64, Tehsil Rajpura, Patiala District, Punjab, 140601, India</p>
+                <p><a href="mailto:sukhmandeep0874.becse26@chitkara.edu.in">Email</a></p>
+            </div>
+            <p>© 2026 Foundly. All Rights Reserved.</p>
+        </footer>
+        </body>
+        </html>
