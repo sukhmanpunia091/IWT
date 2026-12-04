@@ -1,50 +1,134 @@
+<!-- ===== BEFORE : website without maintenance ===== -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My College</title>
+  <style>
+    body   { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header { background: navy; color: white; text-align: center; padding: 15px; }
+    nav    { background: #333; padding: 12px; text-align: center; }
+    nav a  { color: #777; margin: 10px; }
+    .box   { width: 900px; background: white; padding: 20px; margin: 15px auto; }
+    .box p, .box li { color: #bbb; }
+    footer { background: navy; color: white; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My College</h1>
+    <p>Quality Education for Everyone</p>
+  </header>
+
+  <nav>
+    <a href="#notices">Notices</a>
+    <a href="#courses">Courses</a>
+    <a href="https://www.chitkara.edu.in/cources">Admissions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="box" id="notices">
+    <h2>Notices</h2>
+    <ul>
+      <li>Semester 1 exams start on 15 December 2023.</li>
+      <li>Tech Fest 2024 registrations open.</li>
+    </ul>
+  </div>
+
+  <div class="box" id="courses">
+    <h2>Courses</h2>
+    <ul>
+      <li>B.E. Computer Science and Engineering</li>
+      <li>B.E. Electronics and Communication</li>
+    </ul>
+    <p>Admissions page: <a href="https://www.chitkara.edu.in/cources">click here</a></p>
+  </div>
+
+  <div class="box" id="contact">
+    <h2>Contact</h2>
+    <input type="text" placeholder="Email"><br><br>
+    <textarea placeholder="Message"></textarea><br><br>
+    <button>Send</button>
+  </div>
+
+  <footer>&copy; 2023 My College</footer>
+</body>
+</html>
+<!-- ===== AFTER : maintained website ===== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABC College</title>
-<style>
-body{font-family:Arial;margin:0;background:#f4f4f4}
-header,footer{background:navy;color:white;text-align:center;padding:15px}
-nav{text-align:center;padding:12px;background:#333}
-nav a{color:white;margin:10px}
-section{background:white;padding:20px;margin:15px}
-a:focus,button:focus{outline:3px solid orange}
-@media(max-width:600px){
- nav a{display:block;margin:12px}
- section{margin:8px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My College - notices, courses and contact details">
+  <title>My College | Maintained Version</title>
+  <style>
+    body   { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; line-height: 1.5; }
+    header, footer { background: #0b3d91; color: #fff; text-align: center; padding: 18px 10px; }
+    nav    { background: #222; text-align: center; padding: 10px; }
+    nav a  { color: #fff; margin: 0 10px; padding: 6px 8px; display: inline-block; }
+    main   { max-width: 800px; margin: 0 auto; padding: 10px; }
+    section{ background: #fff; padding: 18px; margin: 14px 0; border-radius: 6px; }
+    label  { font-weight: bold; }
+    input, textarea { width: 100%; max-width: 400px; padding: 8px; margin-top: 4px; }
+    button { padding: 8px 18px; background: #0b3d91; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+
+    /* Accessibility */
+    a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid orange; outline-offset: 2px; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: #fff; padding: 8px; z-index: 10; }
+
+    /* Responsive */
+    @media (max-width: 600px) { nav a { display: block; margin: 4px 0; } section { margin: 8px; } }
+  </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to main content</a>
 
-<header><h1>ABC College</h1>
-<p>Quality Education for Everyone</p></header>
+  <header>
+    <h1>My College</h1>
+    <p>Quality Education for Everyone</p>
+  </header>
 
-<nav aria-label="Main navigation">
-<a href="#home">Home</a>
-<a href="#courses">Courses</a>
-<a href="#contact">Contact</a>
-</nav>
+  <nav aria-label="Main navigation">
+    <a href="#notices">Notices</a>
+    <a href="#courses">Courses</a>
+    <a href="https://www.chitkara.edu.in/" target="_blank" rel="noopener">Admissions</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-<main>
-<section id="home">
-<h2>Welcome</h2>
-<p>Explore our college and academic programs.</p>
-</section>
+  <main id="main">
+    <section id="notices">
+      <h2>Latest Notices</h2>
+      <ul>
+        <li>Semester 1 exams start on 15 December 2026.</li>
+        <li>Tech Fest 2027 registrations are now open.</li>
+      </ul>
+    </section>
 
-<section id="courses">
-<h2>Our Courses</h2>
-<p>B.Tech CSE, IT and ECE</p>
-</section>
+    <section id="courses">
+      <h2>Courses Offered</h2>
+      <ul>
+        <li>B.E. Computer Science and Engineering</li>
+        <li>B.E. Electronics and Communication</li>
+        <li>B.E. Artificial Intelligence (new)</li>
+      </ul>
+      <p><a href="https://www.chitkara.edu.in/" target="_blank" rel="noopener">Visit the Admissions page</a></p>
+    </section>
 
-<section id="contact">
-<h2>Contact Us</h2>
-<p>Email: info@example.com</p>
-</section>
-</main>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('status').textContent='Thank you! We will reply soon.';">
+        <p><label for="email">Email</label><br><input type="email" id="email" required></p>
+        <p><label for="msg">Message</label><br><textarea id="msg" rows="3" required></textarea></p>
+        <button type="submit">Send</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
 
-<footer><p>&copy; 2026 ABC College</p></footer>
-
+  <footer>&copy; 2026 My College | Last updated: 4 December 2026</footer>
 </body>
+</html>
+
+
